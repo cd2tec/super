@@ -9,12 +9,12 @@
   },
   "migracoes": {
     "repo": "ReceitaFederal/calculadora-rtc-regime-regular",
-    "commit": "0d4b073da96db8d015e50736d1552bbc7623224e"
+    "commit": "ff5ac61d7cc3a6f74165a77c855739b4d454ae28"
   },
   "base": {
-    "versao": "V0074",
-    "data": "2026-11-26",
-    "hash": "sha256:ad787a58bdb2a9ed54b2ebcda215a0ebafdf23dab9360a4bd5b57f2778cfda83"
+    "versao": "V0078",
+    "data": "2026-12-31",
+    "hash": "sha256:e2fe2a53a63036a329490f02ea3cbb27ffbc979064331fa9e5700e62ae64340b"
   },
   "conferencia": {
     "data": "2026-11-27",
